@@ -1,0 +1,43 @@
+# ───────────── Python ─────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+*.so
+
+# ───────────── Virtual environments ─────────────
+venv/
+.venv/
+env/
+ENV/
+.conda/
+*.conda
+
+# ───────────── IDE / editors ─────────────
+.vscode/
+.idea/
+*.swp
+*~
+.spyproject/
+
+# ───────────── OS junk ─────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ───────────── Logs / temp ─────────────
+*.log
+*.tmp
+
+# ─────────────────────────────────────────────────────────────
+# NOTE — intentionally TRACKED (do NOT ignore):
+#   models/*.pth, checkpoints/*.pth   → trained weights, needed to run
+#   src_hybrid/csv/*.csv              → telemetry behind the reported results
+#   src_hybrid/figures/*.png          → generated result figures
+# The CARLA "agents/" module is NOT included (it is CARLA's own PythonAPI code) —
+# see the README for how to make it importable.
+# ─────────────────────────────────────────────────────────────

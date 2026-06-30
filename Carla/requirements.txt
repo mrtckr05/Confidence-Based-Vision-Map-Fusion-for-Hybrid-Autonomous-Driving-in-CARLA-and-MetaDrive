@@ -1,0 +1,19 @@
+# Hibrit Otonom Sürüş — CARLA (src_hybrid)
+# Python 3.8-3.10 önerilir (CARLA PythonAPI uyumu)
+
+# Derin öğrenme
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Algılama
+ultralytics>=8.0.0          # YOLOv8 engel tespiti
+opencv-python>=4.7.0
+numpy>=1.23.0
+
+# Eğitim / yardımcı
+tqdm>=4.65.0
+
+# Simülatör
+# carla paketi, kurulu CARLA sürümü ile birebir aynı olmalıdır (ör. 0.9.15):
+#   pip install carla==0.9.15
+carla>=0.9.14

@@ -1,0 +1,8 @@
+metadrive-simulator>=0.4.2
+torch>=2.0.0
+torchvision>=0.15.0
+segmentation-models-pytorch>=0.3.3
+numpy>=1.23.0
+opencv-python>=4.7.0
+matplotlib>=3.6.0
+tqdm>=4.65.0
