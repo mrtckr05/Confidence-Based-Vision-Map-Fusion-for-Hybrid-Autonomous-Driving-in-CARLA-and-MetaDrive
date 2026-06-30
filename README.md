@@ -14,6 +14,13 @@ This repository has two self-contained parts: **`Carla/`** and **`Metadrive/`**.
 
 ---
 
+## Demo videos
+
+- **CARLA — Test 1:** https://youtu.be/t7V-4i3qYpw
+- **MetaDrive — Generalization Test 1:** https://youtu.be/im5kaNIcQjw
+
+---
+
 ## Key results
 
 | Metric | CARLA (27 runs) | MetaDrive (24 episodes) |
